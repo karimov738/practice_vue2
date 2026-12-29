@@ -1,14 +1,27 @@
 import Vue from "vue";
 import VueRouter from "vue-router";
+
 import HomeView from "../views/HomeView.vue";
+import StatisticsView from "@/views/StatisticsView.vue";
+import ShowcaseView from "@/views/ShowcaseView.vue";
 
 Vue.use(VueRouter);
 
 const routes = [
   {
-    path: "/",
-    name: "home",
+    path: "/score",
+    name: "score",
     component: HomeView,
+  },
+  {
+    path: "/statistics",
+    name: "statistics",
+    component: StatisticsView,
+  },
+  {
+    path: "/showcase",
+    name: "showcase",
+    component: ShowcaseView,
   },
   {
     path: "/about",
