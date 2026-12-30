@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <!-- ========================= PERSON CARD COMPONENT ========================= -->
+    <!-- ========================= SCORES MINI COMPONENT ========================= -->
     <div class="flex flex-col gap-6 p-5 bg-white rounded-[30px]">
         <div class="flex flex-col gap-4">
             <!-- Top -->
@@ -15,10 +15,10 @@
                 <a class="text-[15px] text-[#276BF0] font-semibold" href="#">View All</a>
             </header>
             <!-- tenis type -->
-            <div class="flex gap-4">
-                <a href="#">Singles</a>
-                <a href="#">Singles</a>
-                <a href="#">Singles</a>
+            <div class="flex gap-4 text-[#BACCFD]">
+                <a class="text-[#16DBCC] bg-[#DCFAF8] px-[6px] py-1 rounded-[5px]" href="#">Singles</a>
+                <a class="px-[6px] py-1 rounded-[5px]" href="#">Doubles</a>
+                <a class="px-[6px] py-1 rounded-[5px]" href="#">Mixed Doubles</a>
             </div>
             <!-- tournament -->
             <div class="flex justify-between">

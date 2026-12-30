@@ -7,12 +7,12 @@
     <div class="flex flex-col gap-6">
         <!-- Header -->
         <div class="text-xl text-[#353E6C] font-bold ">
-            <span>Statistic</span>
+            <slot name="header"></slot>
         </div>
         <!-- STATISTIC CARDS -->
         <div class="flex gap-5">
             <!-- Statistics card -->
-            <div class="flex flex-col justify-between bg-white px-8 py-11 rounded-[30px] h-80">
+            <div class="flex flex-col justify-between bg-white px-8 py-11 rounded-[30px] h-80 w-[80%]">
                 <!-- card top -->
                 <div class="flex justify-between">
                     <!-- left button -->
@@ -23,7 +23,7 @@
                     <img src="@/image_and_icons/icons/arrow_right_mini.svg" alt="">
                 </div>
                 <!-- statistic scales -->
-                <div class="flex gap-2">
+                <div class="flex justify-center gap-2">
                     <div class="flex flex-col items-center gap-[10px] text-[10px] text-[#BACCFD]"><img
                             src="@/image_and_icons/icons/scale_1.png" alt="">01</div>
                     <div class="flex flex-col items-center gap-[10px] text-[10px] text-[#BACCFD]"><img
@@ -52,21 +52,15 @@
             </div>
 
             <!-- Global Statistics card -->
-            <div class="flex flex-col items-center gap-4 h-80 bg-white pt-6 pb-3 w-full rounded-[30px] text-center">
+            <div class="flex flex-col gap-4 h-80 bg-white pt-6 pb-3 w-full rounded-[30px] text-center">
                 <!-- header -->
                 <div class="text-xl text-[#121212] font-medium">
                     <span>Global Statistic</span>
                 </div>
-                <!-- diagram -->
-                <div>
-                    <img src="@/image_and_icons/images/circle_diagram.png" alt="">
-                </div>
-                <!-- colors -->
-                <div class="flex justify-between w-[40%]">
-                    <div class="bg-[linear-gradient(130deg,_#CE9FFC,_#7367F0)] w-[10px] h-[10px]"></div>
-                    <div class="bg-[linear-gradient(130deg,_#FFF6B7,_#F6416C)] w-[10px] h-[10px]"></div>
-                    <div class="bg-[linear-gradient(130deg,_#FFE985,_#FA742B)] w-[10px] h-[10px]"></div>
-                </div>
+
+                <slot name="diagram">
+                    
+                </slot>
             </div>
         </div>
     </div>

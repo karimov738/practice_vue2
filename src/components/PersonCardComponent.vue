@@ -4,14 +4,14 @@
 
 <template>
     <!-- ========================= PERSON CARD COMPONENT ========================= -->
-    <div class="w-100 mt-5 relative">
+    <div class="w-full relative">
         <!-- Person img -->
         <div class="absolute z-1488 right-0">
             <img src="@/image_and_icons/images/person_pic.png" alt="">
         </div>
         <!-- purple-bg -->
         <div class="w-full absolute">
-            <img class="h-48 rounded-tr-[30px] rounded-tl-[30px]" src="@/image_and_icons/images/purple-bg.png" alt="">
+            <img class="w-full h-48 rounded-tr-[30px] rounded-tl-[30px]" src="@/image_and_icons/images/purple-bg.png" alt="">
         </div>
         <!-- Card Content -->
         <div class="flex flex-col gap-12 bg-white pt-10 pb-8 pl-6 rounded-[30px]">
@@ -65,5 +65,6 @@
                 </div>
             </div>
         </div>
+        <slot></slot>
     </div>
 </template>

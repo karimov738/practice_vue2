@@ -6,7 +6,7 @@
     <!-- ========================= RANKINGS COMPONENT ========================= -->
     <div class="flex flex-col gap-6">
         <!-- header -->
-        <span>Rankings</span>
+        <span class="text-xl text-[#353E6C] font-bold">Rankings</span>
 
         <div class="flex justify-between text-white font-medium">
             <!-- 1 -->
