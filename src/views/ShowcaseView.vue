@@ -21,7 +21,7 @@ export default {
 }
 </script>
 
-<template class="max-h-[920px]">
+<template class="maxh[920px]">
     <!-- ========================= SHOWCASE VIEW ========================= -->
     <div class="flex flex-col justify-between max-w-[1400px] max-2xl:max-w-[1138px] mx-auto pl-7 pr-10 pt-12 h-full">
         <!-- TOP -->
@@ -32,13 +32,30 @@ export default {
                 <span>Live Scores</span>
             </MainHeaderComponent>
             <!-- profile settings and other shit -->
-            <HeaderActionsComponent />
+            <HeaderActionsComponent>
+                <!-- search -->
+                <div class=""><img src="@/image_and_icons/icons/Search.png" alt=""></div>
+                <!-- settings -->
+                <div class=""><img src="@/image_and_icons/icons/Settings.png" alt=""></div>
+                <!-- notifications -->
+                <div class=""><img src="@/image_and_icons/icons/Notification.png" alt=""></div>
+                <!-- profile -->
+                <div class=""><img src="@/image_and_icons/images/profile_photo.png" alt=""></div>
+            </HeaderActionsComponent>
         </div>
         <div class="flex justify-between gap-5 mt-6 h-full">
             <!-- LEFT CONTENT -->
             <div class="flex flex-col gap-10 w-full">
-                <NextMatchComponent />
+                <NextMatchComponent>
+                    <template v-slot:header>
+                        Your Next Match
+                    </template>
+                </NextMatchComponent>
+
                 <StatisticsComponent>
+                    <template v-slot:header>
+                        <span>Statistics</span>
+                    </template>
                     <template v-slot:diagram>
                         <div class="flex flex-col gap-4 items-center">
                             <!-- diagram -->
@@ -59,11 +76,12 @@ export default {
                         </div>
                     </template>
                 </StatisticsComponent>
+                
                 <RankingsComponent />
             </div>
 
             <!-- RIGHT CONTENT -->
-            <div class="flex flex-col justify-between gap-5 w-full">
+            <div class="flex flex-col justify-between gap-5 w-[55%]">
                 <PersonCardComponent />
                 <ScoresMiniComponent />
             </div>

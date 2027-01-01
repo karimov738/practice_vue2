@@ -12,7 +12,6 @@ export default {
 <template>
   <div id="app" class="flex">
     <Sidebar />
-
     <main class="flex-1">
       <router-view />
     </main>

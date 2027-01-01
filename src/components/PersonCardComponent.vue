@@ -1,5 +1,12 @@
 <script>
-
+export default {
+    props: {
+        cardClass: {
+            type: String,
+            default: ''
+        }
+    }
+}
 </script>
 
 <template>
@@ -14,7 +21,7 @@
             <img class="w-full h-48 rounded-tr-[30px] rounded-tl-[30px]" src="@/image_and_icons/images/purple-bg.png" alt="">
         </div>
         <!-- Card Content -->
-        <div class="flex flex-col gap-12 bg-white pt-10 pb-8 pl-6 rounded-[30px]">
+        <div :class="['flex flex-col gap-12 bg-white py-11 pl-6 rounded-[30px]', cardClass]">
             <!-- Header and flag -->
             <div class="z-1 flex flex-col text-white gap-[10px]">
                 <!-- header -->

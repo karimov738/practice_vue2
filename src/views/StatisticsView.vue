@@ -28,14 +28,27 @@ export default {
         <!-- TOP -->
         <div class="flex justify-between">
             <MainHeaderComponent>
-                <span>Statistic</span>
+                <span>Statistics</span>
             </MainHeaderComponent>
-            <HeaderActionsComponent />
+            <HeaderActionsComponent>
+                <form class="relative flex items-center bg-white w-65 h-[30px] rounded-[10px]">
+                    <input class="absolute w-full h-full text-[#BACCFD] text-[15px] px-4 rounded-[10px]" type="text"
+                        placeholder="Search here ...">
+                    <!-- search -->
+                    <img class="absolute right-4" src="@/image_and_icons/icons/Search.png" alt="">
+                </form>
+                <!-- settings -->
+                <div class=""><img src="@/image_and_icons/icons/Settings.png" alt=""></div>
+                <!-- notifications -->
+                <div class=""><img src="@/image_and_icons/icons/Notification.png" alt=""></div>
+                <!-- profile -->
+                <div class=""><img src="@/image_and_icons/images/profile_photo.png" alt=""></div>
+            </HeaderActionsComponent>
         </div>
         <!-- LOW SECTION -->
         <div class="flex gap-5 justify-between mt-6 h-full">
             <!-- LEFT CONTENT -->
-            <div class="flex flex-col gap-10 w-full">
+            <div class="flex flex-col gap-10 w-[90%]">
                 <StatisticsComponent>
                     <template v-slot:diagram>
                         <div class="flex gap-6 justify-center items-center">
@@ -57,14 +70,27 @@ export default {
                         </div>
                     </template>
                 </StatisticsComponent>
-                <LatestScoreComponent />
+                <header class="flex justify-between">
+                    <div class="text-[25px] text-[#353E6C] font-bold">
+                        <span>Latest Scores</span>
+                    </div>
+                </header>
+                <LatestScoreComponent></LatestScoreComponent>
                 <RankingsComponent />
             </div>
             <!-- RIGHT CONTENT -->
-            <div class="flex flex-col">
-                <PersonCardComponent>
-                    <NextMatchComponent />
+            <div class="flex flex-col w-1/2">
+                <PersonCardComponent cardClass="rounded-b-[0px]">
+
                 </PersonCardComponent>
+                <NextMatchComponent nameClass="text-[10px] text-[#121212] font-bold"
+                    cardContentClass="h-full rounded-t-[0px] justify-center border-t border-solid border-[#DEDEDE]"
+                    person1Class="flex-col-reverse !gap-1"
+                    person2Class="flex-col !gap-1">
+                    <template v-slot:header>
+                        <span class="text-[25px]">Next Match</span>
+                    </template>
+                </NextMatchComponent>
             </div>
         </div>
     </div>
